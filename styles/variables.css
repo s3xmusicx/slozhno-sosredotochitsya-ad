@@ -1,0 +1,17 @@
+/*
+  Переменные для вашего проекта
+  и их переопределение под различные устройства
+*/
+
+:root {
+  --main-font-family: 'IBM Plex mono', monospace;
+  --main-text-size: 18px;
+  --main-line-height: 130%;
+  --accent-color: #FF0070;
+  --text-color: #F1B2CE;
+  --logo-color: #DB00FF;
+  --background-color: #000028;
+  --title-text-color: #FF0070;
+  --subtitle-text: #000028;
+  --button-color: #FF0070;
+}
